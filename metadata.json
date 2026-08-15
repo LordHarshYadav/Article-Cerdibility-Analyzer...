@@ -1,0 +1,6 @@
+{
+  "name": "Article Credibility Analyzer",
+  "description": "An AI-powered fake news and article credibility detection tool using NLP and real-time web search grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
